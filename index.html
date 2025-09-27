@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Tareas - Empresa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <div class="min-h-screen bg-gray-100 p-6">
+            <div class="max-w-4xl mx-auto">
+                <header class="mb-8 text-center">
+                    <h1 class="text-3xl font-bold text-gray-900 mb-2">Gestor de Tareas</h1>
+                    <p class="text-gray-600">Organiza y gestiona las tareas de tu empresa</p>
+                </header>
+
+                
+                <div class="bg-white rounded-lg p-6 shadow-sm mb-6">
+                    <h2 class="text-xl font-semibold text-gray-900 mb-4">Añadir Nueva Tarea</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                        <div>
+                            <label for="task-title" class="block text-sm font-medium text-gray-700 mb-2">
+                                Título de la tarea
+                            </label>
+                            <input
+                                type="text"
+                                id="task-title"
+                                class="task-input w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                                placeholder="Escribe la tarea..."
+                            />
+                        </div>
+                        <div>
+                            <label for="task-date" class="block text-sm font-medium text-gray-700 mb-2">
+                                Fecha límite
+                            </label>
+                            <input
+                                type="date"
+                                id="task-date"
+                                class="task-input w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                            />
+                        </div>
+                    </div>
+                    <button
+                        id="add-task-btn"
+                        class="w-full bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-700 transition-colors font-medium"
+                    >
+                        Añadir Tarea
+                    </button>
+                </div>
+
+                
+                <div class="bg-white rounded-lg p-6 shadow-sm">
+                    <h2 class="text-xl font-semibold text-gray-900 mb-4">Lista de Tareas</h2>
+                    <div id="tasks-container" class="space-y-4">
+                        <div class="text-center py-8 text-gray-500">
+                            <p>No hay tareas pendientes. ¡Añade tu primera tarea!</p>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-white rounded-lg p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900">Total</h3>
+                        <p id="total-tasks" class="text-2xl font-bold text-blue-600">0</p>
+                    </div>
+                    <div class="bg-white rounded-lg p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900">Completadas</h3>
+                        <p id="completed-tasks" class="text-2xl font-bold text-green-500">0</p>
+                    </div>
+                    <div class="bg-white rounded-lg p-4 text-center">
+                        <h3 class="text-lg font-semibold text-gray-900">Pendientes</h3>
+                        <p id="pending-tasks" class="text-2xl font-bold text-orange-500">0</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
